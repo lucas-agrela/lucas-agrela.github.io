@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lucas — Jornalista de tecnologia</title>
-<meta name="description" content="Portfólio de Lucas, jornalista de tecnologia em São Paulo. Reportagens, jornalismo de dados e entrevistas.">
+<title>Lucas Agrela — Jornalista de tecnologia</title>
+<meta name="description" content="Portfólio de Lucas Agrela, jornalista de tecnologia em São Paulo. Reportagens sobre inteligência artificial e entrevistas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -26,64 +26,62 @@
    ===================================================================== */
 
 const PERFIL = {
-  nome: "Lucas",
+  nome: "Lucas Agrela",
   cargo: "Jornalista de tecnologia",
   cidade: "São Paulo",
-  bio: "Repórter de tecnologia no Estadão, com trabalho em jornalismo de dados (Estadão Dados) e entrevistas com executivos do setor. Fundador do Tec Dica, blog de tecnologia no ar desde 2012.",
+  bio: "Repórter de tecnologia no Estadão, com cobertura de inteligência artificial, jornalismo de dados (Estadão Dados) e entrevistas com executivos do setor.",
   foto: "",                  // ex.: "foto.jpg" (coloque o arquivo na mesma pasta). Vazio = mostra as iniciais
-  email: "seuemail@exemplo.com",
+  email: "",                 // ex.: "seuemail@gmail.com". Vazio = sem botão de e-mail
   links: [
-    { nome: "LinkedIn", url: "https://www.linkedin.com/" },
-    { nome: "Tec Dica", url: "https://tecdica.com.br" },
-    { nome: "RockRadar", url: "https://rockradar.com.br" }
+    { nome: "LinkedIn", url: "https://www.linkedin.com/in/lucasagrela/" }
   ]
 };
 
-const TEMAS = ["Tecnologia", "Dados", "Entrevistas"];
+const TEMAS = ["Reportagens", "Entrevistas", "Análises"];
 
 const MATERIAS = [
   {
-    titulo: "[Exemplo] Reportagem especial sobre inteligência artificial no Brasil",
-    veiculo: "Estadão",
-    data: "2026-10-12",
-    tema: "Tecnologia",
-    resumo: "Troque este texto por um resumo curto da matéria.",
-    link: "https://www.estadao.com.br/",
+    titulo: "Como a IA está mudando a rotina dos bancos por dentro e por fora; entenda e veja casos",
+    veiculo: "Estadão", data: "", tema: "Reportagens",
+    link: "https://www.estadao.com.br/economia/negocios/como-a-ia-esta-mudando-a-rotina-dos-bancos-por-dentro-e-por-fora-entenda-e-veja-casos/",
     destaque: true
   },
   {
-    titulo: "[Exemplo] Levantamento de dados sobre uso de celular no país",
-    veiculo: "Estadão",
-    data: "2026-08-03",
-    tema: "Dados",
-    resumo: "Matéria feita com o time do Estadão Dados.",
-    link: "https://www.estadao.com.br/",
-    pdf: "exemplo.pdf",
+    titulo: "Como a inteligência artificial supera os melhores matemáticos do mundo e quais são os riscos disso",
+    veiculo: "Estadão", data: "", tema: "Reportagens",
+    link: "https://www.estadao.com.br/economia/negocios/como-a-inteligencia-artificial-supera-os-melhores-matematicos-do-mundo-e-quais-sao-os-riscos-disso/",
     destaque: true
   },
   {
-    titulo: "[Exemplo] Entrevista com executivo de uma big tech",
-    veiculo: "Estadão",
-    data: "2026-05-20",
-    tema: "Entrevistas",
-    resumo: "Pingue-pongue sobre estratégia da empresa no Brasil.",
-    link: "https://www.estadao.com.br/",
+    titulo: "Entrevista: Mati Staniszewski, CEO da ElevenLabs, fala sobre o bloqueio à clonagem de voz por IA",
+    veiculo: "Estadão", data: "", tema: "Entrevistas",
+    link: "https://www.estadao.com.br/economia/negocios/entrevista-mati-staniszewski-elevenlabs-bloqueio-clonagem-de-voz-ia/",
     destaque: true
   },
   {
-    titulo: "[Exemplo] Matéria publicada só no impresso",
-    veiculo: "Estadão (impresso)",
-    data: "2025-11-30",
-    tema: "Tecnologia",
-    resumo: "Use o campo pdf para matérias que não estão online.",
-    pdf: "exemplo.pdf"
+    titulo: "Os ganhos da inteligência artificial nas empresas brasileiras",
+    veiculo: "Estadão", data: "", tema: "Reportagens",
+    link: "https://www.estadao.com.br/economia/negocios/ia-ganhos-empresas-brasileiras/"
   },
   {
-    titulo: "[Exemplo] Guia publicado no Tec Dica",
-    veiculo: "Tec Dica",
-    data: "2025-06-10",
-    tema: "Tecnologia",
-    link: "https://tecdica.com.br"
+    titulo: "Robôs de IA tomam a internet e humanos viram minoria na web; entenda",
+    veiculo: "Estadão", data: "", tema: "Reportagens",
+    link: "https://www.estadao.com.br/economia/negocios/ia-robo-internet-entenda-humanos-minoria-web/"
+  },
+  {
+    titulo: "Exibir anúncios é negócio promissor para manter ChatGPT gratuito, diz executivo da OpenAI",
+    veiculo: "Estadão", data: "", tema: "Entrevistas",
+    link: "https://www.estadao.com.br/economia/negocios/exibir-anuncios-e-negocio-promissor-para-manter-chatgpt-gratuito-diz-executivo-da-openai/"
+  },
+  {
+    titulo: "Inteligência artificial pode transformar a fala na principal forma de usar a internet; entenda",
+    veiculo: "Estadão", data: "", tema: "Reportagens",
+    link: "https://www.estadao.com.br/economia/negocios/inteligencia-artificial-pode-transformar-a-fala-na-principal-forma-de-usar-a-internet-entenda/"
+  },
+  {
+    titulo: "Usei o Photoshop feito por IA e vi que o mercado de software precisa mudar para não morrer",
+    veiculo: "Estadão", data: "", tema: "Análises",
+    link: "https://www.estadao.com.br/economia/negocios/usei-o-photoshop-feito-por-ia-e-vi-que-o-mercado-de-software-precisa-mudar-para-nao-morrer/"
   }
 ];
 /* ======================= FIM DA ÁREA DE EDIÇÃO ======================= */
@@ -145,7 +143,7 @@ const MATERIAS = [
 
   /* lista */
   .lista{list-style:none}
-  .item{display:grid;grid-template-columns:120px 1fr auto;gap:24px;padding:20px 0;border-bottom:1px solid var(--linha);align-items:baseline}
+  .item{display:grid;grid-template-columns:1fr auto;gap:24px;padding:20px 0;border-bottom:1px solid var(--linha);align-items:baseline}
   .item .quando{font-size:13px;color:var(--suave);font-variant-numeric:tabular-nums}
   .item h3{font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.25}
   .item .resumo{font-size:15px;color:#4a4741;margin-top:4px}
@@ -237,7 +235,7 @@ const MATERIAS = [
     (m.link ? `<a href="${esc(m.link)}" target="_blank" rel="noopener">Ler matéria ↗</a>` : "") +
     (m.pdf ? `<a href="pdfs/${esc(m.pdf)}" target="_blank" rel="noopener">PDF</a>` : "") +
     `</div>`;
-  const meta = m => `<div class="meta"><span class="tema">${esc(m.tema)}</span><span>${esc(m.veiculo)}</span></div>`;
+  const meta = m => `<div class="meta"><span class="tema">${esc(m.tema)}</span><span>${esc(m.veiculo)}</span>${m.data ? `<span>${fmt(m.data)}</span>` : ""}</div>`;
 
   const dest = todas.filter(m => m.destaque);
   if (!dest.length) $("destaques").remove();
@@ -246,7 +244,7 @@ const MATERIAS = [
       ${meta(m)}
       <h3>${esc(m.titulo)}</h3>
       ${m.resumo ? `<p class="resumo">${esc(m.resumo)}</p>` : `<div style="flex:1"></div>`}
-      <div class="meta"><span>${fmt(m.data)}</span></div>
+      
       ${acoes(m)}
     </article>`).join("");
 
@@ -270,7 +268,6 @@ const MATERIAS = [
     $("contagem").textContent = `${lista.length} ${lista.length === 1 ? "matéria" : "matérias"}`;
     $("lista").innerHTML = lista.length ? lista.map(m => `
       <li class="item">
-        <span class="quando">${fmt(m.data)}</span>
         <div>
           <h3>${esc(m.titulo)}</h3>
           ${m.resumo ? `<p class="resumo">${esc(m.resumo)}</p>` : ""}
